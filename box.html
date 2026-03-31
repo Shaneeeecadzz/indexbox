@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Petron Fuel Prices</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto auto;
+            gap: 20px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .box {
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        /* Petron Blue for header */
+        .header-box {
+            background-color: #004aad; /* Petron blue */
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Yellow replaced with white background for fuel prices */
+        .prices-box {
+            background-color: #ffffff;
+            color: #004aad;
+            border: 2px solid #004aad;
+            font-size: 18px;
+        }
+
+        .fuel {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            font-weight: bold;
+        }
+
+        .price {
+            color: #d71920; /* Petron red for price */
+        }
+
+        .promo-box {
+            background-color: #d71920; /* Petron red */
+            color: white;
+            font-size: 16px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="grid-container">
+        <div class="box header-box">
+            PETRON<br><br>
+            <hr>
+            BLAZE 100 👆⚙️  <br><br>
+            <hr>
+            Tapat Sayo❤️
+
+            
+        </div>
+
+        <div class="box prices-box">
+            <div class="fuel">
+                <span>Gasoline 95</span>
+                <span class="price">₱65.50</span>
+            </div>
+            <div class="fuel">
+                <span>Gasoline 97</span>
+                <span class="price">₱68.00</span>
+            </div>
+            <div class="fuel">
+                <span>Diesel</span>
+                <span class="price">₱56.75</span>
+            </div>
+        </div>
+
+        <div class="box promo-box">
+            Promo: Buy 1L, Get 100ml Free!<br>
+            Open 24/7
+        </div>
+    </div>
+
+    <center>
+<a href="index.html">Next</a>
+</center>
+</body>
+</html>
